@@ -1,0 +1,3 @@
+[2026-02-10] [COMPLETED] 步骤1：获取项目 - Fork并克隆heroui-mcp项目成功
+[2026-02-10] [COMPLETED] 步骤2：阅读代码 - Node.js MCP服务端项目，支持stdio和SSE协议
+[2026-02-10] [COMPLETED] 步骤3：本地测试 - 成功获取42个工具，环境变量：SALESFORCE_ENDPOINT, SALESFORCE_ACCESS_TOKEN, PORT
